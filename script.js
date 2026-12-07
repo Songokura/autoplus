@@ -7,7 +7,7 @@
   var NAV_BREAK = 1100;               /* порог бургера и оверлея меню - одно число с styles.css */
   var MOBILE = window.matchMedia('(max-width: 760px)');
   var HAS_IO = 'IntersectionObserver' in window;
-  var WA = 'https://wa.me/77011189228?text=';
+  var WA = 'https://wa.me/77018100530?text=';
 
   /* ---------- конверсии Google Ads: звонок, WhatsApp, форма ---------- */
   function conv(key) {
