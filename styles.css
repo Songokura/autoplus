@@ -348,6 +348,7 @@ h1 { font-size: clamp(38px, 5.2vw, 76px); font-weight: 800; color: #fff; letter-
 /* адреса */
 .addr { grid-template-columns: repeat(5, minmax(0,1fr)); }
 .addr .c h3 { font-size: 22px; }
+.addr .c .hours { margin-top: auto; padding-top: 10px; }
 .btns-contacts { margin-top: 36px; }
 
 /* форма */
